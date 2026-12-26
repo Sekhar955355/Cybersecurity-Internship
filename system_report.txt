@@ -1,0 +1,9 @@
+
+Cybersecurity Lab Information
+==============================
+
+Hostname: kali
+IP Address: 127.0.1.1
+MAC Address: 0x80027c3fb76
+Operating System: Linux
+Version: 7.3.7+kali.3-amd64
